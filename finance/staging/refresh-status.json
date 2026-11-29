@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "completed_at": "2026-11-28T02:04:05.339Z",
-  "attempted_at": "2026-11-28T02:02:42.227Z",
-  "snapshot_id": "e847b8c6c3d2b7dc4243cec5c1c072db0d68305cd790887da268a7a4b85e2f8d",
-  "previous_snapshot_id": "58233a699ba2f29059e8e5c342c97b4e6ac2df616129f1f28076c7fbafb11f63",
+  "completed_at": "2026-11-29T13:32:21.284Z",
+  "attempted_at": "2026-11-29T13:30:29.614Z",
+  "snapshot_id": "e0c75113e5838b80a08dc1e7cbfe151c21002357f55a86a3753fe71c21276846",
+  "previous_snapshot_id": "e847b8c6c3d2b7dc4243cec5c1c072db0d68305cd790887da268a7a4b85e2f8d",
   "verification": {
     "start": "2024-01-01",
-    "end": "2026-11-27",
-    "days": 1062,
+    "end": "2026-11-28",
+    "days": 1063,
     "nativeControls": 42
   },
-  "producer_revision": "64f20ad2e67a89c18e7a9fe9b5046b095729e3ca",
-  "last_successful_at": "2026-11-28T02:04:05.339Z"
+  "producer_revision": "cac8b2096bdd6b1cc3b0680959f6c23c73e6d912",
+  "last_successful_at": "2026-11-29T13:32:21.284Z"
 }
