@@ -1,102 +1,102 @@
 {
-  "updated": "2026-11-30T13:58:14.238Z",
+  "updated": "2026-12-01T21:30:54.195Z",
   "rolling": {
     "window": {
-      "since": "2025-11-01",
-      "until": "2026-10-31",
+      "since": "2025-12-01",
+      "until": "2026-11-30",
       "monthsUsed": 12
     },
     "adSpend": {
       "meta": {
-        "spend": 64523.35,
+        "spend": 64140.16,
         "source": "Meta Marketing API insights"
       },
       "google": {
-        "spend": 9163.63,
+        "spend": 8990.76,
         "source": "Google Ads API GAQL"
       },
-      "blended": 73686.98
+      "blended": 73130.92
     },
     "customerMetrics": {
-      "avgAOV": 31.45,
+      "avgAOV": 31.37,
       "ordersPerCustomer": 1.03,
-      "marginPct": 0.551,
-      "newCustomers": 6181,
-      "totalCustomers": 7503,
-      "totalOrders": 7732
+      "marginPct": 0.543,
+      "newCustomers": 6081,
+      "totalCustomers": 7387,
+      "totalOrders": 7609
     },
-    "ltv": 17.85,
-    "cac": 11.92,
-    "ratio": 1.5
+    "ltv": 17.54,
+    "cac": 12.03,
+    "ratio": 1.46
   },
   "previousRolling": {
     "window": {
-      "since": "2024-11-01",
-      "until": "2025-10-31",
+      "since": "2024-12-01",
+      "until": "2025-11-30",
       "monthsUsed": 12
     },
     "adSpend": {
       "meta": {
-        "spend": 51697.44,
+        "spend": 53410.11,
         "source": "Meta Marketing API insights"
       },
       "google": {
-        "spend": 8970.53,
+        "spend": 9113.62,
         "source": "Google Ads API GAQL"
       },
-      "blended": 60667.97
+      "blended": 62523.73
     },
     "customerMetrics": {
-      "avgAOV": 34.82,
+      "avgAOV": 34.5,
       "ordersPerCustomer": 1.04,
-      "marginPct": 0.626,
-      "newCustomers": 5843,
-      "totalCustomers": 6926,
-      "totalOrders": 7193
+      "marginPct": 0.621,
+      "newCustomers": 5907,
+      "totalCustomers": 7051,
+      "totalOrders": 7300
     },
-    "ltv": 22.67,
-    "cac": 10.38,
-    "ratio": 2.18
+    "ltv": 22.28,
+    "cac": 10.58,
+    "ratio": 2.11
   },
   "rollingComparison": {
     "status": "ok",
-    "previousRatio": 2.18,
+    "previousRatio": 2.11,
     "previousWindow": {
-      "since": "2024-11-01",
-      "until": "2025-10-31"
+      "since": "2024-12-01",
+      "until": "2025-11-30"
     },
-    "absoluteChange": -0.68,
-    "percentChange": -31.2
+    "absoluteChange": -0.65,
+    "percentChange": -30.8
   },
   "cumulative": {
     "window": {
-      "since": "2023-11-01",
-      "until": "2026-10-31",
+      "since": "2023-12-01",
+      "until": "2026-11-30",
       "monthsUsed": 36,
       "monthsCap": 36
     },
     "adSpend": {
       "meta": {
-        "spend": 137694.57,
+        "spend": 142601.21,
         "source": "Meta Marketing API insights"
       },
       "google": {
-        "spend": 25805.71,
+        "spend": 25971.03,
         "source": "Google Ads API GAQL"
       },
-      "blended": 163500.28
+      "blended": 168572.24
     },
     "customerMetrics": {
-      "avgAOV": 33.46,
-      "ordersPerCustomer": 1.05,
-      "marginPct": 0.582,
-      "newCustomers": 14738,
-      "totalCustomers": 17841,
-      "totalOrders": 18658
+      "avgAOV": 33.4,
+      "ordersPerCustomer": 1.04,
+      "marginPct": 0.575,
+      "newCustomers": 15129,
+      "totalCustomers": 18350,
+      "totalOrders": 19150
     },
-    "ltv": 20.45,
-    "cac": 11.09,
-    "ratio": 1.84
+    "ltv": 19.97,
+    "cac": 11.14,
+    "ratio": 1.79
   },
   "goals": {
     "targetRatio": 3,
