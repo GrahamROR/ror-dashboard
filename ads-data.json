@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:00:44.336Z",
+  "updated": "2026-12-08T14:47:45.564Z",
   "days": {
     "2025-08-01": {
       "google": {
@@ -8841,11 +8841,11 @@
     },
     "2026-12-05": {
       "meta": {
-        "spend": 156.63,
+        "spend": 156.64,
         "conversions": 9,
         "conversionValue": 384.01,
         "clicks": 597,
-        "impressions": 26452,
+        "impressions": 26453,
         "source": "Meta Marketing API insights"
       },
       "google": {
@@ -8859,19 +8859,37 @@
     },
     "2026-12-06": {
       "meta": {
-        "spend": 157.92,
+        "spend": 157.94,
         "conversions": 7,
         "conversionValue": 289.29,
-        "clicks": 549,
-        "impressions": 27174,
+        "clicks": 551,
+        "impressions": 27179,
         "source": "Meta Marketing API insights"
       },
       "google": {
         "spend": 24.04,
-        "conversions": 0.849586,
-        "conversionValue": 24.08,
+        "conversions": 1.849586,
+        "conversionValue": 53.57,
         "clicks": 155,
         "impressions": 6369,
+        "source": "Google Ads API GAQL"
+      }
+    },
+    "2026-12-07": {
+      "meta": {
+        "spend": 147.65,
+        "conversions": 6,
+        "conversionValue": 324.88,
+        "clicks": 482,
+        "impressions": 27266,
+        "source": "Meta Marketing API insights"
+      },
+      "google": {
+        "spend": 26.74,
+        "conversions": 2.565644,
+        "conversionValue": 103.76,
+        "clicks": 137,
+        "impressions": 6492,
         "source": "Google Ads API GAQL"
       }
     }
