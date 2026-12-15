@@ -1,15 +1,15 @@
 {
   "status": "success",
-  "completed_at": "2026-12-14T06:33:27.282Z",
-  "attempted_at": "2026-12-14T06:30:47.771Z",
-  "snapshot_id": "0c5910dabc5dea8153d44ca1575962972ac2085f4c00f7818db60f1e479a0d69",
-  "previous_snapshot_id": "8601cf8bd50c73459ddb16d0e8885cfd38739ede42513924c5fd17bc3f555e4c",
+  "completed_at": "2026-12-15T03:47:20.191Z",
+  "attempted_at": "2026-12-15T03:46:34.604Z",
+  "snapshot_id": "50f678b14a8598bad1c5683b4f271882416c34d90ba4195e2036c15d34e6b0fd",
+  "previous_snapshot_id": "0c5910dabc5dea8153d44ca1575962972ac2085f4c00f7818db60f1e479a0d69",
   "verification": {
     "start": "2024-01-01",
-    "end": "2026-12-13",
-    "days": 1078,
+    "end": "2026-12-14",
+    "days": 1079,
     "nativeControls": 43
   },
-  "producer_revision": "a6b76aeaae22dea6356abd13167197f6298d154b",
-  "last_successful_at": "2026-12-14T06:33:27.282Z"
+  "producer_revision": "ddb59a5513e1dd49a2f7daa8ad5d90db21660ec1",
+  "last_successful_at": "2026-12-15T03:47:20.191Z"
 }
