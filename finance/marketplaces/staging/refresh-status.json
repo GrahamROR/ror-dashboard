@@ -1,34 +1,34 @@
 {
   "status": "success",
   "live": true,
-  "attempted_at": "2026-12-20T01:09:45.149Z",
-  "completed_at": "2026-12-20T01:15:55.672Z",
-  "snapshot_sha256": "e1ad95a1ae2686ac7faa62d005ed98f4cfc24b767c3138431179728f7f0a64bb",
+  "attempted_at": "2026-12-21T01:22:40.274Z",
+  "completed_at": "2026-12-21T01:28:55.997Z",
+  "snapshot_sha256": "95226dc18e8ec5d182d431f53a58a4ceaed9aa2992a672e45bad4c2445147f13",
   "calculation_version": "marketplace-native-components-v1",
   "mechanism": "Automatic read-only marketplace APIs; existing management maths; StockHub owns OAuth refresh",
   "source_covered_through": {
-    "etsy": "2026-12-19",
-    "noths": "2026-12-19"
+    "etsy": "2026-12-20",
+    "noths": "2026-12-20"
   },
   "verification": {
     "etsy": {
       "start": "2025-08-01",
-      "end": "2026-12-19",
-      "days": 506,
-      "orders": 1584,
-      "source_sha256": "9543339dca569e81aa8c56fcea10dc34a1c9b8ad180e6004b4123f1a74cc9504"
+      "end": "2026-12-20",
+      "days": 507,
+      "orders": 1586,
+      "source_sha256": "7a16efc8bdff04231d1027a7af5bd93dba63c963caeaf097f1a4fab51e07cb6e"
     },
     "noths": {
       "start": "2025-08-01",
-      "end": "2026-12-19",
-      "days": 506,
-      "orders": 5562,
-      "source_sha256": "40565d71c84a1190daa4714bc03490bcf74184a69a3e3dfe081746e89591b844"
+      "end": "2026-12-20",
+      "days": 507,
+      "orders": 5577,
+      "source_sha256": "feb91024ff366a9ac452899c90f08286f84b447e8bc845f60e747eb36634b963"
     }
   },
   "historical_control_comparison": {
     "status": "matched",
     "differences": 0
   },
-  "producer_revision": "99e78676738228db090944b0e458b7577c7970d8"
+  "producer_revision": "e0ef09247e657032ea5fe56e82f3827b1f4963cf"
 }
