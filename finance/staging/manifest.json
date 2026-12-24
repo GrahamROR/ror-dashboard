@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "0bae1e1a28e0ab476045da6e8c2cd85fbcb8f815fef28b30c72c1ef80b719503",
-  "file": "snapshots/0bae1e1a28e0ab476045da6e8c2cd85fbcb8f815fef28b30c72c1ef80b719503.json",
-  "sha256": "e555cf7f9b33e2cdbf989d3e7388d4c70c899b4109e75ede8f6ad0ba07e0a091",
-  "previous_snapshot_id": "a7caad2bf2256ab6c661f09bf288b3bf63a59c54b30b61c4011fff444ec70a2e",
+  "snapshot_id": "b3ae77858c7ddc430c697865e2a2f241abebb2dd5be95d33e5c59cba91252c38",
+  "file": "snapshots/b3ae77858c7ddc430c697865e2a2f241abebb2dd5be95d33e5c59cba91252c38.json",
+  "sha256": "7b6d2c5d8eacdec9b42099d49a032d6613edc71c6a9be98abf3c5aa765b9a77a",
+  "previous_snapshot_id": "0bae1e1a28e0ab476045da6e8c2cd85fbcb8f815fef28b30c72c1ef80b719503",
   "approval": "Canonical commercial reporting; production publication requires explicit activation"
 }
