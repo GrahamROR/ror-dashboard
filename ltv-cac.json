@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:25:50.072Z",
+  "updated": "2027-01-02T10:35:54.911Z",
   "rolling": {
     "window": {
       "since": "2026-01-01",
@@ -8,14 +8,14 @@
     },
     "adSpend": {
       "meta": {
-        "spend": 59020.26,
+        "spend": 59020.34,
         "source": "Meta Marketing API insights"
       },
       "google": {
         "spend": 8851.8,
         "source": "Google Ads API GAQL"
       },
-      "blended": 67872.06
+      "blended": 67872.14
     },
     "customerMetrics": {
       "avgAOV": 31.02,
@@ -77,14 +77,14 @@
     },
     "adSpend": {
       "meta": {
-        "spend": 146232.53,
+        "spend": 146232.61,
         "source": "Meta Marketing API insights"
       },
       "google": {
         "spend": 26276.54,
         "source": "Google Ads API GAQL"
       },
-      "blended": 172509.07
+      "blended": 172509.15
     },
     "customerMetrics": {
       "avgAOV": 33.28,
