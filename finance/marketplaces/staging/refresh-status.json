@@ -1,34 +1,12 @@
 {
-  "status": "success",
+  "status": "failed",
   "live": true,
-  "attempted_at": "2027-01-01T02:54:32.029Z",
-  "completed_at": "2027-01-01T03:00:24.144Z",
+  "attempted_at": "2027-01-02T02:45:33.407Z",
   "snapshot_sha256": "182e61e815d8f5fe29968161944280f10a6034fa31d84b93c5ffce3624929979",
-  "calculation_version": "marketplace-native-components-v1",
-  "mechanism": "Automatic read-only marketplace APIs; existing management maths; StockHub owns OAuth refresh",
+  "warning": "Automatic marketplace refresh failed; last validated snapshot retained.",
   "source_covered_through": {
     "etsy": "2026-12-31",
     "noths": "2026-12-31"
   },
-  "verification": {
-    "etsy": {
-      "start": "2025-08-01",
-      "end": "2026-12-31",
-      "days": 518,
-      "orders": 1601,
-      "source_sha256": "6ba2ffbcc571a70c709c594b767ac5eea0c4aeaac765a38262ec137cfd41a441"
-    },
-    "noths": {
-      "start": "2025-08-01",
-      "end": "2026-12-31",
-      "days": 518,
-      "orders": 5610,
-      "source_sha256": "656614742384640a371d726d831870ad4a450e4607b137ddeecbdb3c05fb7aed"
-    }
-  },
-  "historical_control_comparison": {
-    "status": "matched",
-    "differences": 0
-  },
-  "producer_revision": "ec03ca28cb5e6dec3ab0b793546fbaa30cd8fcb7"
+  "producer_revision": "e58a6b148832ba502eb482c5f4166630aee724cd"
 }
